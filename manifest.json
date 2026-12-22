@@ -1,0 +1,9 @@
+{
+  "name": "Ölü Şehir: Zombi Hayatta Kalma",
+  "short_name": "Ölü Şehir",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0f1a21",
+  "theme_color": "#0f1a21"
+}
