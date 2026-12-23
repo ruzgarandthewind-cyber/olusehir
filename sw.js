@@ -1,4 +1,4 @@
-const CACHE = 'olu-sehir-v6';
+const CACHE = 'olu-sehir-v7';
 const ASSETS = [
   './',
   './index.html',
